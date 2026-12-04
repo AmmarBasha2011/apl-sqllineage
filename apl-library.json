@@ -1,0 +1,20 @@
+{
+  "name": "sqllineage",
+  "package": "sqllineage",
+  "version": "1.0.0",
+  "title": "مكتبة sqllineage — مكتبة sqllineage للغة APL للغة APL",
+  "description": "مكتبة sqllineage للغة APL. كلمات عربية للغة APL تلف حزمة sqllineage.",
+  "entry": "sqllineage_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sqllineage"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sqllineage"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sqllineage"
+}
